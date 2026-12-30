@@ -1,0 +1,73 @@
+{
+  "objects": [
+    {
+      "object": "AttributePicklist",
+      "file": "01-AttributePicklist.csv",
+      "operation": "insert",
+      "match_on": ["Name"]
+    },
+    {
+      "object": "AttributeCategory",
+      "file": "04-AttributeCategory.csv",
+      "operation": "insert",
+      "match_on": ["Name"]
+    },
+    {
+      "object": "AttributePicklistValue",
+      "file": "02-AttributePicklistValue.csv",
+      "operation": "insert",
+      "match_on": ["Picklist.Name", "Value"]
+    },
+    {
+      "object": "AttributeDefinition",
+      "file": "03-AttributeDefinition.csv",
+      "operation": "insert",
+      "match_on": ["Name"]
+    },
+    {
+      "object": "ProductClassification",
+      "file": "05-ProductClassification.csv",
+      "operation": "insert",
+      "match_on": ["Name"]
+    },
+    {
+      "object": "AttributeCategoryAttribute",
+      "file": "06-AttributeCategoryAttribute.csv",
+      "operation": "insert",
+      "match_on": ["AttributeCategory.Name", "AttributeDefinition.Name"]
+    },
+    {
+      "object": "ProductClassificationAttr",
+      "file": "07-ProductClassificationAttr.csv",
+      "operation": "insert",
+      "match_on": ["ProductClassification.Name", "AttributeDefinition.Name"]
+    },
+    {
+      "object": "Product2",
+      "file": "08-Product2.csv",
+      "operation": "insert",
+      "match_on": ["Name"]
+    },
+    {
+      "object": "ProductCategoryProduct",
+      "file": "09-ProductCategoryProduct.csv",
+      "operation": "insert",
+      "match_on": ["Product.Name", "ProductCategory.Name"]
+    }
+  ],
+  "needs_input": [
+    "Supply Code values for all six AttributePicklist records and the two ProductClassification records; the workbook exports provide names but no codes, and Code is required by the described schemas.",
+    "Supply Code values for all 18 AttributePicklistValue records; the workbook provides each value but not its required Code.",
+    "Supply IsRequired and IsPriceImpacting values for all seven AttributeDefinition records. The available workbook extraction contains attribute names only, so these settings cannot be preserved without the source values.",
+    "Supply DataType for Number of Lessons and DeveloperName values for the seven AttributeDefinition records; the available workbook extraction provides no datatype for Number of Lessons or API names, and DeveloperName is non-nillable in the described schema. Labels and Names otherwise follow the workbook spelling exactly.",
+    "Confirm or provide the ProductCategory records corresponding to the three classification names. ProductCategoryProduct.ProductCategoryId references ProductCategory, while the supplied mapping values are ProductClassification names; the validated plan directs retaining the mappings as provided, so no unrequested ProductCategory records are fabricated.",
+    "Product2 rows contain only the requested Name values. Add any business-required product fields if the eventual load process requires them; no SKU, family, description, type, pricing, or selling-model values were specified."
+  ],
+  "after_load": [
+    "Review and provide the needs_input values before loading; do not load rows with required blank Code or DataType fields.",
+    "Load objects in the listed order so parent records precede records that refer to them.",
+    "Resolve relationship columns by the referenced record Name; do not substitute Salesforce record IDs in the reviewed CSVs.",
+    "After loading, verify the six picklists and 18 values, seven attribute definitions, two categories, two classifications, nine category-attribute links, seven classification-attribute links, three Product2 records, and three product/category links; ensure no duplicate relationship tuples were created.",
+    "Review the product/category relationship type mismatch before loading ProductCategoryProduct rows."
+  ]
+}
