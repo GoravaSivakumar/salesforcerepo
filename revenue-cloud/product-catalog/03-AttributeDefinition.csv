@@ -1,0 +1,8 @@
+Name,Label,DataType,IsRequired,IsPriceImpacting,Picklist.Name
+Langauge,Langauge,Picklist,,,Language
+Level,Level,Picklist,,,Level
+Delivery Method,Delivery Method,Picklist,,,Delivery Method
+Scheduling Type,Scheduling Type,Picklist,,,Scheduling Type
+Lesson Duration,Lesson Duration,Picklist,,,Lesson Duration
+Number of Lessons,Number of Lessons,,,,
+Product Duration,Product Duration,Picklist,,,Product Duration

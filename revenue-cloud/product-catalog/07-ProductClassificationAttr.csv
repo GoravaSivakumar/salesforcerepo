@@ -1,0 +1,8 @@
+ProductClassification.Name,AttributeDefinition.Name,Status
+Private Training Classification,Langauge,Active
+Private Training Classification,Level,Active
+Private Training Classification,Delivery Method,Active
+Private Training Classification,Scheduling Type,Active
+Private Training Classification,Lesson Duration,Active
+Private Training Classification,Number of Lessons,Active
+Flex Classification,Product Duration,Active
