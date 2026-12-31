@@ -1,0 +1,6 @@
+Mapping_ID,Catalog_Name,Product_Code,Category_Name,Status,Notes
+CAT-01,Core Revenue Catalog,CRM-CORE,CRM Licenses,Ready,Map to active CRM category.
+CAT-02,Core Revenue Catalog,BILL-AUTO,Billing Modules,Ready,Map to active Billing category.
+CAT-03,Core Revenue Catalog,SUITE-REV,Bundles,Ready,Primary bundle listing.
+CAT-04,Core Revenue Catalog,ADDON-TAX,Compliance Add-Ons,Review,Hold activation until tax approval.
+CAT-05,Services Catalog,SVC-ONB,Onboarding,Review,Confirm if already present in org.
