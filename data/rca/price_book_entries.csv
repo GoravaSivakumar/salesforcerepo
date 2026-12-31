@@ -1,0 +1,7 @@
+PBE_Code,Product_Code,Price_Book_Name,Currency_Code,Unit_Price,Status,Billing_Frequency,Org_Match_Status,Manual_Pre_Load_Duplicate_Check
+PBE-01,CRM-CORE,Standard Price Book,USD,65,Active,Monthly,Not verified,Required before load: check product/price-book/currency combination
+PBE-02,BILL-AUTO,Standard Price Book,USD,110,Active,Monthly,Not verified,Required before load: check product/price-book/currency combination
+PBE-03,SUITE-REV,Standard Price Book,USD,150,Active,Monthly,Not verified,Required before load: check product/price-book/currency combination
+PBE-04,ADDON-TAX,Standard Price Book,USD,35,Draft,Annual,Not verified; Draft state preserved,Required before load: check product/price-book/currency combination
+PBE-05,SVC-ONB,Standard Price Book,USD,1500,Active,One-Time,Not verified; workbook indicates existing status should be checked,Required before load: verify existing product and product/price-book/currency combination
+PBE-06,SUITE-REV,Enterprise APAC Book,USD,135,Active,Annual,Not verified,Required before load: check product/price-book/currency combination
