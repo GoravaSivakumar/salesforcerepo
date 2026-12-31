@@ -1,0 +1,8 @@
+Status,ProductClassificationId,ProductClassificationName,AttributeDefinitionId,AttributeDefinitionName,AttributeCategoryId,AttributeCategoryName
+Active,,Private Training Classification,,Langauge,,Private Training Attributes
+Active,,Private Training Classification,,Level,,Private Training Attributes
+Active,,Private Training Classification,,Delivery Method,,Private Training Attributes
+Active,,Private Training Classification,,Scheduling Type,,Private Training Attributes
+Active,,Private Training Classification,,Lesson Duration,,Private Training Attributes
+Active,,Private Training Classification,,Number of Lessons,,Private Training Attributes
+Active,,Flex Classification,,Product Duration,,Flex Attribute
