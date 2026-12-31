@@ -1,0 +1,9 @@
+Assignment_ID,Product_Code,Attribute_Code,Product2Id,AttributeDefinitionId,Sequence,IsReadOnly,DefaultValue,Source_Override_Default_Value
+PA-001,CLOUD-PRO,ATTR-REGION,,,1,false,US-East,US-East
+PA-002,CLOUD-PRO,ATTR-SEATS,,,2,false,25,25
+PA-003,CLOUD-PRO,ATTR-SSO,,,3,false,True,True
+PA-004,SEC-SHIELD,ATTR-SEATS,,,1,false,10,10
+PA-005,SEC-SHIELD,ATTR-TERM,,,2,false,12,12
+PA-006,BUNDLE-ENT,ATTR-REGION,,,1,false,EU-Central,EU-Central
+PA-007,BUNDLE-ENT,ATTR-STORAGE,,,2,false,2000,2000
+PA-008,SUP-PREM,ATTR-SLA,,,1,true,Platinum,Platinum

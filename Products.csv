@@ -1,0 +1,6 @@
+ProductCode,Name,Description,IsActive,Type,Source_Product_Type,Source_Catalog_Name,Source_Selling_Model,Source_Base_Price
+CLOUD-PRO,Cloud Workspace Pro,"Collaborative cloud workspace with SSO, file storage, and team permissions.",true,,Simple Product,Enterprise SaaS Catalog,Evergreen Subscription,49
+SEC-SHIELD,Endpoint Security Shield,Automated endpoint threat protection and compliance monitoring agent.,true,,Simple Product,Enterprise SaaS Catalog,Term-Based Subscription,25
+BUNDLE-ENT,Enterprise Digital Suite,"All-in-one bundle combining Cloud Workspace Pro, Endpoint Security Shield, and Analytics.",true,Bundle,Bundle Product,Enterprise SaaS Catalog,Evergreen Subscription,120
+ADDON-AI,AI Assistant Add-On,Generative AI copilot add-on for automated ticket summaries and workflow tips.,true,,Add-On,AI Solutions Catalog,Usage-Based,15
+SUP-PREM,24x7 Premier Support,Dedicated technical account manager with 1-hour SLA response guarantee.,true,,Service,Support Services Catalog,Annual Subscription,299
