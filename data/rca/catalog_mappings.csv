@@ -1,0 +1,6 @@
+Mapping_ID,Catalog_Name,Product_Code,Category_Name,Status,Notes,Org_Match_Status,Manual_Pre_Load_Duplicate_Check,Activation_Readiness
+CAT-01,Core Revenue Catalog,CRM-CORE,CRM Licenses,Ready,Map to active CRM category.,Not verified,Required before load: check catalog/category/product combination,Source marked Ready; org match still unverified
+CAT-02,Core Revenue Catalog,BILL-AUTO,Billing Modules,Ready,Map to active Billing category.,Not verified,Required before load: check catalog/category/product combination,Source marked Ready; org match still unverified
+CAT-03,Core Revenue Catalog,SUITE-REV,Bundles,Ready,Primary bundle listing.,Not verified,Required before load: check catalog/category/product combination,Source marked Ready; org match still unverified
+CAT-04,Core Revenue Catalog,ADDON-TAX,Compliance Add-Ons,Review,Hold activation until tax approval.,Not verified; Review state preserved,Required before load: check catalog/category/product combination,Pending review; not approved for activation
+CAT-05,Services Catalog,SVC-ONB,Onboarding,Review,Confirm if already present in org.,Not verified; workbook indicates existing status should be checked,Required before load: verify existing product and catalog/category/product combination,Pending review; not approved for activation

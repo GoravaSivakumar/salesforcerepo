@@ -1,0 +1,5 @@
+Bundle_ID,Parent_Product_Code,Child_Product_Code,Min_Quantity,Default_Quantity,Requirement_Type,Org_Match_Status,Manual_Pre_Load_Duplicate_Check
+BND-01,SUITE-REV,CRM-CORE,1,5,Required,Not verified,Required before load
+BND-02,SUITE-REV,BILL-AUTO,1,1,Required,Not verified,Required before load
+BND-03,SUITE-REV,ADDON-TAX,0,0,Optional,Not verified,Required before load
+BND-04,SUITE-REV,SVC-ONB,0,1,Optional,Not verified; workbook indicates existing status should be checked,Required before load; verify existing product and relationship before inclusion
