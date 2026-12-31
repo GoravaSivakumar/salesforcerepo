@@ -1,0 +1,3 @@
+Parent_Product_Code,Child_Product_Code,ParentProductId,ChildProductId,ProductRelationshipTypeId,IsComponentRequired,IsDefaultComponent
+BUNDLE-ENT,CLOUD-PRO,,,,true,true
+BUNDLE-ENT,SEC-SHIELD,,,,true,true

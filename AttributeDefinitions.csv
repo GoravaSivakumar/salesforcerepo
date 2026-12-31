@@ -1,0 +1,7 @@
+Code,Label,DataType,IsRequired,DefaultValue,Description,Source_Allowed_Values
+ATTR-REGION,Deployment Region,Picklist,true,US-East,Primary cloud data center region for tenant provisioning.,"US-East, EU-Central, AP-South"
+ATTR-SEATS,Seat Quantity,Number,true,10,Number of licensed end-user seats included in the subscription.,1 - 10000
+ATTR-TERM,Contract Term (Months),Picklist,true,12,Duration of the customer agreement in months.,"12, 24, 36"
+ATTR-SSO,SSO Enabled,Checkbox,false,True,Indicates whether SAML 2.0 Single Sign-On is enabled.,"True, False"
+ATTR-SLA,Support SLA Tier,Picklist,false,Standard,Target response time tier assigned to the product.,"Standard, Gold, Platinum"
+ATTR-STORAGE,Storage Limit (GB),Number,false,500,Maximum cloud storage allocation in gigabytes.,100 - 10000
